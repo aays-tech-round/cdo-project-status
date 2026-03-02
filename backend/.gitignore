@@ -1,0 +1,67 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.*
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# SQLite database
+*.sqlite3
+*.db
+
+# Migrations (optional – keep if using Alembic)
+# alembic/versions/
+
+# Uploaded files (if you store user uploads)
+uploads/
+media/
+static/
+
+# Gunicorn
+gunicorn.pid
+
+# Docker
+*.env.docker
+docker-compose.override.yml
